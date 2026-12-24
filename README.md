@@ -18,8 +18,8 @@ When someone connects, it sends them an SSH greeting. It logs the time, their IP
 Needs Python 3.10 or newer.
 
 ```bash
-cd banner
-python3 honeypot.py
+cd ssh-honeypots/banner
+python3 banner_honeypot.py
 ```
 
 Then, in a second terminal:
