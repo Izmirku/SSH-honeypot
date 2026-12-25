@@ -1,1 +1,4 @@
 logs.txt
+host_key
+.venv/
+__pycache__/
